@@ -1,0 +1,8 @@
+version: 1
+
+environment:
+  packages: [python-3.12]
+
+checks:
+  secret-leak-detector:
+    cmd: [python3, scripts/secret_scanner.py]
